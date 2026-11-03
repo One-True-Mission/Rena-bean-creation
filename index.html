@@ -39,10 +39,13 @@
     .class-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .class-photo.no-img { display: none; }
     .class-photo-wrap { margin: 0 0 1.4rem 0; }
+    .class-flyer { width: 260px; max-width: 100%; margin: 0 0 1.4rem 0; }
+    .class-flyer img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 2px 10px rgba(40,30,18,0.08); transition: transform 0.25s, box-shadow 0.25s; }
+    .class-flyer a:hover img { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(40,30,18,0.16); }
     .class-photo-wrap .class-photo { margin-bottom: 0.5rem; }
     .class-photo-credit { font-size: 0.72rem; color: var(--text-dim); font-weight: 300; line-height: 1.5; max-width: 260px; }
     .class-photo-credit a { color: var(--red); text-decoration: underline; }
-    @media (max-width: 700px) { .class-photo { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; } .class-photo-credit { max-width: 300px; margin: 0 auto; text-align: center; } }
+    @media (max-width: 700px) { .class-photo { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; } .class-photo-credit { max-width: 300px; margin: 0 auto; text-align: center; } .class-flyer { width: 100%; max-width: 300px; margin-left: auto; margin-right: auto; } }
     .class-card-flag { display: inline-block; background: var(--green); color: #fff; font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; padding: 0.3rem 1rem; border-radius: 0 0 8px 0; }
     .class-card-body { padding: 1.4rem 2rem 2rem; }
     .class-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
@@ -333,6 +336,11 @@
             <h3>Christmas Barn Quilt Class</h3>
             <span class="class-card-date">Saturday, December 12, 2026</span>
           </div>
+          <figure class="class-flyer">
+            <a href="assets/barn-quilt-flyer.jpg" target="_blank" rel="noopener" aria-label="Open the full-size Christmas Barn Quilt Class flyer">
+              <img src="assets/barn-quilt-flyer-thumb.jpg" alt="Flyer for Rena's Christmas Barn Quilt Class on December 12, 2026 at Welcome Home Retreat Center, showing the barn quilt designs to choose from" width="520" height="673" loading="lazy" decoding="async" onerror="this.closest('figure').style.display='none'">
+            </a>
+          </figure>
           <div class="class-meta">
             <div class="class-meta-item"><span class="class-meta-label">When</span>Saturday, December 12, 9am to 3pm</div>
             <div class="class-meta-item"><span class="class-meta-label">Where</span>Welcome Home Retreat Center<br>120 Shanes Lane, Weatherford</div>
