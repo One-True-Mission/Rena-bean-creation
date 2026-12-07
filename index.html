@@ -68,7 +68,7 @@
     .class-signup { border-top: 1px solid var(--border); padding-top: 1.5rem; }
     .class-signup-label { font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-dim); font-weight: 600; margin-bottom: 0.9rem; }
     .class-form { display: flex; align-items: stretch; gap: 0.7rem; flex-wrap: wrap; }
-    .class-form input[type="text"], .class-form input[type="email"] { flex: 1; min-width: 160px; padding: 0.85rem 1rem; border: 1px solid var(--border); border-radius: 10px; background: #fff; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--text); outline: none; box-sizing: border-box; transition: border-color 0.2s; }
+    .class-form input[type="text"], .class-form input[type="email"], .class-form input[type="tel"] { flex: 1; min-width: 160px; padding: 0.85rem 1rem; border: 1px solid var(--border); border-radius: 10px; background: #fff; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--text); outline: none; box-sizing: border-box; transition: border-color 0.2s; }
     .class-form input::placeholder { color: var(--text-dim); }
     .class-form input:focus { border-color: var(--red); }
     .class-form button { flex-shrink: 0; background: var(--red); color: #fff; border: none; border-radius: 10px; padding: 0.85rem 1.9rem; font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; cursor: none; transition: background 0.2s, transform 0.15s; box-shadow: 0 2px 12px var(--red-glow); white-space: nowrap; }
@@ -83,7 +83,7 @@
     @media (max-width: 560px) { .class-designs-btn { width: 100%; box-sizing: border-box; justify-content: center; white-space: normal; text-align: center; } }
     @media (max-width: 700px) {
       .class-form { flex-direction: column; }
-      .class-form input[type="text"], .class-form input[type="email"], .class-form button { width: 100%; flex: none; }
+      .class-form input[type="text"], .class-form input[type="email"], .class-form input[type="tel"], .class-form button { width: 100%; flex: none; }
     }
     @media (max-width: 900px) {
       body[data-page="home"] .hero { padding-top: calc(6.5rem + var(--banner-h, 44px)); }
@@ -104,7 +104,7 @@
 
   <!-- CLASS ANNOUNCEMENT BANNER -->
   <div id="class-banner">
-    <span class="cb-text"><strong>Christmas Gnome Appliqu&eacute; starts Nov 11</strong> &middot; Christmas Barn Quilt Class Dec 12</span>
+    <span class="cb-text"><strong>December Barn Quilt Class is full!</strong> &middot; Join the list for 2027 classes</span>
     <a href="#classes" class="cb-btn">View Class</a>
   </div>
 
@@ -282,90 +282,48 @@
   <section id="classes">
     <div class="section-label reveal">Upcoming Classes</div>
     <h2 class="section-title reveal reveal-delay-1">Quilting Classes<br>with Rena</h2>
-    <p class="section-sub reveal reveal-delay-1">Join Rena in person for a multi-week quilting class or a one-day workshop. Spots are limited, so reserve yours early.</p>
+    <p class="section-sub reveal reveal-delay-1">Join Rena in person at Welcome Home Retreat Center for hands-on quilting and barn quilt classes. Spots fill up fast.</p>
 
     <div class="class-list reveal reveal-delay-2">
-      <div class="class-group-label">Current Class</div>
       <article class="class-card class-card-featured">
-        <div class="class-card-flag">Next Up</div>
+        <div class="class-card-flag">Join the List</div>
         <div class="class-card-body">
           <div class="class-card-head">
-            <h3>Christmas Gnome Appliqu&eacute;</h3>
-            <span class="class-card-date">Starts November 11, 2026</span>
+            <h3>Barn Quilt Classes</h3>
+            <span class="class-card-date">More dates coming in 2027</span>
           </div>
-          <figure class="class-photo-wrap">
-            <div class="class-photo">
-              <img src="assets/gnome.jpg" alt="Gnome for the Holidays appliqu&eacute; pillow with a red snowflake hat and white beard, framed by red, green, and black strips" width="800" height="800" loading="lazy" decoding="async" onerror="this.closest('figure').style.display='none'">
-            </div>
-            <figcaption class="class-photo-credit">Photo and pattern: Gnome for the Holidays Pillow by <a href="https://mygirlfriendsquiltshoppe.com/products/gnome-for-the-holidays-pillow-downloadable-pattern" target="_blank" rel="noopener">My Girlfriend's Quilt Shoppe</a>. Used with permission.</figcaption>
-          </figure>
-          <div class="class-meta">
-            <div class="class-meta-item"><span class="class-meta-label">When</span>Wednesdays, 10am to 2pm, for 4 weeks</div>
-            <div class="class-meta-item"><span class="class-meta-label">Where</span>Welcome Home Retreat Center<br>120 Shanes Lane, Weatherford</div>
-            <div class="class-meta-item"><span class="class-meta-label">Cost</span>$40 for the full 4-week class</div>
-          </div>
-          <p class="class-card-note">Over four weeks you will learn hand-turned appliqu&eacute; five different ways while making the Gnome for the Holidays pillow pictured here, just in time for the holidays. Bring your usual sewing supplies. You will have your own 8-foot work area with a comfortable chair, and coffee and tea are provided. Fabric and supplies are separate from the class fee. Questions about what to bring? Give Rena a call.</p>
-          <div class="class-pattern">
-            <div class="class-pattern-text">
-              <strong>Purchase the pattern before class</strong>
-              Each student needs their own copy of the Gnome for the Holidays Pillow pattern, available as a downloadable PDF from My Girlfriend's Quilt Shoppe.
-            </div>
-            <a href="https://mygirlfriendsquiltshoppe.com/products/gnome-for-the-holidays-pillow-downloadable-pattern" target="_blank" rel="noopener" class="btn-primary class-pattern-btn">Buy the Pattern &#8594;</a>
-          </div>
+          <p class="class-card-note">Barn quilts are traditional quilt block designs painted onto wooden boards. Once you finish, you can hang yours in your sewing room, on the porch, or anywhere around the house. Rena's December class filled up fast, so she is planning more barn quilt classes at Welcome Home Retreat Center. Join the interest list and Rena will reach out as soon as the next date is set.</p>
+          <ul class="class-includes">
+            <li>One-day class at Welcome Home Retreat Center</li>
+            <li>Choose from several quilt block designs</li>
+            <li>All painting supplies provided</li>
+            <li>No experience needed, just come create</li>
+          </ul>
           <div class="class-signup">
-            <div class="class-signup-label">Save Your Seat</div>
-            <form class="class-form" id="reserveForm" action="https://formspree.io/f/xykakgzj" method="POST" onsubmit="submitWaitlist(event)">
-              <input type="text" name="first_name" placeholder="First name" required>
-              <input type="text" name="last_name" placeholder="Last name" required>
-              <input type="email" name="email" placeholder="Email address" required>
+            <div class="class-signup-label">Join the Barn Quilt Interest List</div>
+            <form class="class-form" id="barnQuiltInterestForm" action="https://formspree.io/f/xykakgzj" method="POST" onsubmit="submitWaitlist(event)">
+              <input type="text" name="first_name" placeholder="First name" autocomplete="given-name" required>
+              <input type="text" name="last_name" placeholder="Last name" autocomplete="family-name" required>
+              <input type="email" name="email" placeholder="Email address" autocomplete="email" required>
+              <input type="tel" name="phone" placeholder="Phone (optional)" autocomplete="tel">
               <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input type="hidden" name="_subject" value="New Christmas Gnome class spot request from Rena Bean Creations site">
-              <input type="hidden" name="signup_type" value="Class Reservation">
-              <button type="submit">Reserve Your Spot</button>
+              <input type="hidden" name="_subject" value="New Barn Quilt interest list signup from Rena Bean Creations site">
+              <input type="hidden" name="signup_type" value="Barn Quilt Interest">
+              <button type="submit" data-success="You're on the list!">Join the List</button>
             </form>
-            <p class="class-signup-call">Prefer to call? Reach Rena at <a href="tel:8174588409">(817) 458-8409</a>.</p>
+            <p class="class-signup-call">Questions? Reach Rena at <a href="tel:8174588409">(817) 458-8409</a>.</p>
           </div>
         </div>
       </article>
 
-      <div class="class-group-label">Coming Up</div>
       <article class="class-card">
-        <div class="class-card-flag flag-later">One-Day Workshop</div>
+        <div class="class-card-flag flag-later">Class Full</div>
         <div class="class-card-body">
           <div class="class-card-head">
             <h3>Christmas Barn Quilt Class</h3>
             <span class="class-card-date">Saturday, December 12, 2026</span>
           </div>
-          <figure class="class-flyer">
-            <a href="assets/barn-quilt-flyer.jpg" target="_blank" rel="noopener" aria-label="Open the full-size Christmas Barn Quilt Class flyer">
-              <img src="assets/barn-quilt-flyer-thumb.jpg" alt="Flyer for Rena's Christmas Barn Quilt Class on December 12, 2026 at Welcome Home Retreat Center, showing the barn quilt designs to choose from" width="520" height="673" loading="lazy" decoding="async" onerror="this.closest('figure').style.display='none'">
-            </a>
-          </figure>
-          <div class="class-meta">
-            <div class="class-meta-item"><span class="class-meta-label">When</span>Saturday, December 12, 9am to 3pm</div>
-            <div class="class-meta-item"><span class="class-meta-label">Where</span>Welcome Home Retreat Center<br>120 Shanes Lane, Weatherford</div>
-            <div class="class-meta-item"><span class="class-meta-label">Cost</span>$50 per person, all supplies provided</div>
-          </div>
-          <p class="class-card-note">Spend a festive Saturday painting your own 2' &times; 2' barn quilt. Choose from several holiday and classic designs, including a cardinal, wreath, snowflake, poinsettia, Christmas tree, and more. All supplies are provided and there is no clean up, just come create.</p>
-          <ul class="class-includes">
-            <li>Bring an apron and a lunch</li>
-            <li>Bring 1 to 2 dozen cookies for the cookie exchange</li>
-            <li>Hot chocolate provided</li>
-            <li>All painting supplies included</li>
-          </ul>
-          <div class="class-signup">
-            <div class="class-signup-label">Get Your Ticket</div>
-            <p class="class-signup-call" style="margin-top:0;margin-bottom:0.9rem;">Call Rena at <a href="tel:8174588409">(817) 458-8409</a> for tickets, or leave your info below and she will reach out.</p>
-            <form class="class-form" id="barnQuiltForm" action="https://formspree.io/f/xykakgzj" method="POST" onsubmit="submitWaitlist(event)">
-              <input type="text" name="first_name" placeholder="First name" required>
-              <input type="text" name="last_name" placeholder="Last name" required>
-              <input type="email" name="email" placeholder="Email address" required>
-              <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input type="hidden" name="_subject" value="New Barn Quilt Class ticket request from Rena Bean Creations site">
-              <input type="hidden" name="signup_type" value="Barn Quilt Class Reservation">
-              <button type="submit">Request a Ticket</button>
-            </form>
-          </div>
+          <p class="class-card-note" style="margin-bottom:0;">Thank you to everyone who signed up! This class is full. Join the interest list above to hear about the next barn quilt class first.</p>
         </div>
       </article>
     </div>
